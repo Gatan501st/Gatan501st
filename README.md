@@ -20,11 +20,13 @@ CompTIA **CySA+** · CompTIA **Security+** · Africahackon 6-month cybersecurity
 |---|---|---|
 | [**DeepPhish**](https://github.com/Gatan501st/Deephish-An-Explainable-Multimodal-AI-System-for-Phishing-Detection-) | Explainable multimodal phishing detection: fine-tuned BERT for email text, an MLP URL classifier (16 features), VirusTotal enrichment, attachment hash checks, and Gmail / Proton Mail extensions | Python, Flask, PyTorch, Transformers, scikit-learn, Supabase |
 | [**Home SOC Lab**](https://github.com/Gatan501st/soc-home-lab) | Segmented lab (Kali, Windows 11, Windows 10 Enterprise, FLARE VM, REMnux) feeding Wazuh with Sysmon telemetry; custom detection rules mapped to MITRE ATT&CK; endpoint hunting with Velociraptor | Wazuh, Sysmon, Velociraptor, VirtualBox |
+| [**Malware Analysis**](https://github.com/Gatan501st/malware-analysis) | Write-ups of a keylogger, a remote access trojan, a dropper, a trojanised PuTTY and an encrypted traffic capture, with indicators and ATT&CK mapping | FLARE VM, REMnux, Process Monitor, Wireshark, INetSim |
 | [**Azure RDP Honeypot**](https://github.com/Gatan501st/Azure-Honeypot) | Internet-exposed VM sending failed RDP logons to Microsoft Sentinel, enriched with geolocation by a PowerShell script and plotted on a live attack map | Azure, Microsoft Sentinel, KQL, PowerShell |
+| [**IoT Security**](https://github.com/Gatan501st/iot-security) | Hand-built security devices, starting with a breadboard ESP32 Marauder for Wi-Fi and Bluetooth testing | ESP32, Marauder firmware, Wireshark |
 
 ### Currently building
-- **Cowrie SSH honeypot + Pi-hole** on a Raspberry Pi 4, with a dashboard for attacker sessions and DNS data
-- **AI-assisted SOC tooling:** a Wazuh alert triage assistant, a Cowrie session analyst, and a CISA KEV → Velociraptor hunt pipeline with human approval before any hunt runs
+- **Pi-hole** on a Raspberry Pi 4, for network-wide DNS blocking
+- **AI-assisted SOC tooling:** a Wazuh alert triage assistant and a CISA KEV → Velociraptor hunt pipeline with human approval before any hunt runs
 
 ---
 
