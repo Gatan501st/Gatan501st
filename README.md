@@ -32,12 +32,12 @@ CompTIA **CySA+** · CompTIA **Security+** · Africahackon 6-month cybersecurity
 
 ### Toolkit
 
-**Detection & response:** Wazuh · Microsoft Sentinel (KQL) · Sysmon · Velociraptor
-**Malware analysis:** FLARE VM · REMnux
-**Adversary emulation (for purple teaming):** Kali Linux · Metasploit · PowerShell Empire · C2 concepts (Sliver, Mythic, Havoc)
-**Web & API testing:** OWASP Web & API Top 10 · ffuf · jwt_tool · mitmproxy · Postman
-**Frameworks:** MITRE ATT&CK · NIST CSF 2.0 · CIS Controls v8
-**Languages:** Python · PowerShell · Bash
+- **Detection & response:** Wazuh · Microsoft Sentinel (KQL) · Sysmon · Velociraptor
+- **Malware analysis:** FLARE VM · REMnux
+- **Adversary emulation (for purple teaming):** Kali Linux · Metasploit · PowerShell Empire · C2 concepts (Sliver, Mythic, Havoc)
+- **Web & API testing:** OWASP Web & API Top 10 · ffuf · jwt_tool · mitmproxy · Postman
+- **Frameworks:** MITRE ATT&CK · NIST CSF 2.0 · CIS Controls v8
+- **Languages:** Python · PowerShell · Bash
 
 ---
 
