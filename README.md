@@ -24,9 +24,7 @@ CompTIA **CySA+** · CompTIA **Security+** · Africahackon 6-month cybersecurity
 | [**Azure RDP Honeypot**](https://github.com/Gatan501st/Azure-Honeypot) | Internet-exposed VM sending failed RDP logons to Microsoft Sentinel, enriched with geolocation by a PowerShell script and plotted on a live attack map | Azure, Microsoft Sentinel, KQL, PowerShell |
 | [**IoT Security**](https://github.com/Gatan501st/iot-security) | Hand-built security devices, starting with a breadboard ESP32 Marauder for Wi-Fi and Bluetooth testing | ESP32, Marauder firmware, Wireshark |
 
-### Currently building
-- **Pi-hole** on a Raspberry Pi 4, for network-wide DNS blocking
-- **AI-assisted SOC tooling:** a Wazuh alert triage assistant and a CISA KEV → Velociraptor hunt pipeline with human approval before any hunt runs
+
 
 ---
 
