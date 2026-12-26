@@ -1,9 +1,7 @@
 # Hi, I'm Gatanna (Gatan)
 
 **Security analyst focused on threat detection, incident response and malware analysis.**
-BSc Computer Science, Strathmore University (2026) · Kenya
 
-I attack my own lab, then build the detections and hunts that would have caught me.
 
 <a href="https://www.linkedin.com/in/gatanna-waruinge-807413290"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?style=flat-square&logo=linkedin&logoColor=white" /></a>
 
